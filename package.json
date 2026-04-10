@@ -1,0 +1,26 @@
+{
+  "name": "e-mail-testes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "smtp:diag": "tsx smtp_diagnostico.ts",
+    "build": "tsc -p tsconfig.json",
+    "smtp:html": "tsx smtp_teste_html.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "nodemailer": "^8.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/nodemailer": "^8.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
